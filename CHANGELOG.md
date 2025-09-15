@@ -1,3 +1,15 @@
+# v0.0.2 (Mon Sep 15 2025)
+
+#### ⚠️ Pushed to `main`
+
+- Update amber.yaml ([@thematerialstruggle-collab](https://github.com/thematerialstruggle-collab))
+
+#### Authors: 1
+
+- [@thematerialstruggle-collab](https://github.com/thematerialstruggle-collab)
+
+---
+
 # v0.0.1 (Mon Sep 15 2025)
 
 :tada: This release contains work from a new contributor! :tada:
